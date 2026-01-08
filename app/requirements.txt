@@ -1,0 +1,18 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+pydantic-settings
+python-dotenv
+sqlalchemy
+psycopg2-binary
+httpx
+loguru
+
+# AI / Vector
+openai
+langchain
+sentence-transformers
+
+# Cache / Utils
+redis
+tenacity
